@@ -1,0 +1,194 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uncle Lemon | Mission 002</title><style>*{box-sizing:border-box}body{margin:0;background:#101d32;color:#eef4ff;font:18px system-ui}header,main{max-width:900px;margin:auto;padding:24px}header{border-bottom:1px solid #41536a}small{color:#b6c8df}h1{color:#ffe16b;margin:8px 0}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #64758d;border-radius:12px;padding:13px 18px;background:#243953;color:white;margin:5px}button:hover{background:#3d5574}button:disabled{opacity:.45;cursor:default}.primary{background:#ffe16b;color:#142238;font-weight:bold;border:0}.panel{background:#1b2c44;border:1px solid #41536a;border-radius:20px;padding:24px;margin:16px 0}input{width:100%;padding:14px;border-radius:10px;border:1px solid #8394a9;background:#fff;color:#17283d}#feedback{min-height:30px;color:#ffe16b;white-space:pre-line}.track{height:8px;background:#40516a;border-radius:8px;overflow:hidden}.fill{height:100%;background:#ffe16b}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}.tiles button{min-width:45px;padding:12px}.slots{font-size:28px;letter-spacing:5px;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td{padding:8px;border-bottom:1px solid #52647c}p{line-height:1.6}svg{width:100%;max-height:150px} .good{color:#8de6a5!important}</style><header><small>UNCLE LEMON ACADEMY / EXAM TRAINING</small><h1>Mission 002</h1><div>Supercars & Aviation Academy</div><svg viewBox="0 0 700 120" aria-label="Sports car and airplane illustration"><path d="M0 103H700" stroke="#63738a" stroke-dasharray="20 12"/><path d="M35 80L55 58 110 53 143 25 224 25 270 57 319 65 332 91H35Z" fill="#d94b45"/><path d="M124 51L150 33H218L246 51Z" fill="#a9d7ee"/><circle cx="91" cy="90" r="21" fill="#0b1422" stroke="#b9c5d3" stroke-width="6"/><circle cx="275" cy="90" r="21" fill="#0b1422" stroke="#b9c5d3" stroke-width="6"/><path d="M365 50L440 48 485 10 508 10 489 48 631 48 662 58 631 68 489 68 508 105 485 105 440 68 365 65 345 82 330 82 342 58 330 34 345 34Z" fill="#dce8f5"/><path d="M570 52H627" stroke="#4385b6" stroke-width="5" stroke-dasharray="8 6"/></svg></header><main id="app"></main><script>
+const vocab=`handsome|good-looking, usually describing a man
+new|not old or used before
+classmate|a student in your class
+young|not old
+woman|an adult female person
+very|to a high degree
+beautiful|very nice to look at
+too|also
+nice to meet you|a greeting when you meet someone for the first time
+cousin|the child of your aunt or uncle
+writer|a person who writes books or stories
+uncle|the brother of your mother or father, or the husband of your aunt
+aunt|the sister of your mother or father, or the wife of your uncle
+wife|a married woman in relation to her partner
+daughter|a female child of a parent
+husband|a married man in relation to his partner
+son|a male child of a parent
+dear|loved or important to someone
+family|a group of related people
+elementary school|a school for younger children
+house|a building where people live
+parents|your mother and father or other people raising you
+living room|a room for relaxing with family
+wall|a vertical side of a room
+purple|the color made by mixing red and blue paint
+favorite|liked more than others
+color|red, blue, green, or another shade
+kitchen|a room for cooking
+dining room|a room for eating meals
+but|a word that connects contrasting ideas
+gray|the color between black and white
+brown|the color of chocolate
+cookie|a small sweet baked snack
+mice|more than one mouse
+maybe|perhaps
+sofa|a long soft seat for several people
+hungry|needing food
+notebook|a book of blank pages for writing
+marker|a pen with a thick tip
+brush|a tool with hairs used for painting or cleaning
+gift|something you give to someone
+pencil case|a container for pens and pencils
+bathroom|a room with a toilet or bath
+table|furniture with a flat top and legs
+bedroom|a room for sleeping
+near|not far from
+between|in the space separating two things
+behind|at the back of something
+in front of|before something in position
+special|different from the usual in an important way
+inside|in the inner part of something
+just|only or simply
+each other|one another
+above|at a higher position than something
+enough|as much as needed
+person|a human being
+lion|a large wild cat with a mane on adult males
+over there|in that place away from here
+king|a male ruler
+some|an unspecified amount or number
+elephant|a large animal with a trunk
+so|to such a degree
+any|an unspecified amount or number, often in questions or negatives
+tiger|a large wild cat with stripes
+zebra|an animal like a horse with black and white stripes
+back|the rear part of something
+help|to make something easier for someone
+world|the earth and its people
+example|something that shows what an idea means
+bug|a small insect in everyday speech
+food|things people or animals eat
+clean up|to make a place tidy
+full|containing as much as possible
+healthy|well and not sick
+thanks to|because of someone or something helpful
+clean|not dirty
+all|every one of a group
+cute|pretty in a sweet way
+great|very good
+free|not busy
+weekend|Saturday and Sunday
+Saturday|the day after Friday
+together|with other people
+ready|prepared to do something
+p.m.|the time from noon to before midnight
+o'clock|used to show an exact hour
+day|a period of twenty-four hours
+today|this day
+study|to learn about a subject
+English|the language used in this game
+take a walk|to go walking for pleasure
+movie|a film
+ take pictures|to use a camera to make photos
+party|a social event for people to enjoy
+report|an account of information or news
+popular|liked by many people
+fan|someone who likes a person, team, or activity very much
+shake hands|to greet someone by holding and moving their hand
+everyone|every person
+sign|to write your name on something
+hurry|to move quickly
+follow|to do what rules or instructions say
+fight|to struggle against someone
+magic|special powers or tricks
+safe|not in danger
+concert|a live music show
+schedule|a plan of times and activities
+quiet|making little noise
+airport|a place where airplanes take off and land
+pilot|a person who flies an airplane
+passenger|a person traveling in a vehicle
+engine|a machine that powers a vehicle
+exhibition|an event where things are shown
+engineer|a person who designs or builds machines
+expensive|costing a lot of money
+improve|to make something better
+prefer|to like one thing more than another
+strategy|a plan for success
+however|a word introducing a contrasting idea
+routine|something you do regularly
+confident|believing in your abilities`.split('\n').map(x=>x.trim().split('|'));
+const grammar=`The pilot are flying the airplane.|are|is|Use is with one pilot.
+He can drives a sports car.|drives|drive|Use the base verb after can.
+The race starts on 9 a.m.|on|at|Use at with clock times.
+Don't running near the airplane.|running|run|Use the base verb after don't.
+Let's to watch the race.|to watch|watch|Use the base verb after let's.
+I am looking at they.|they|them|Use an object pronoun after at.
+There is three cars in the garage.|is|are|Use are with plural nouns.
+What are the driver doing?|are|is|One driver takes is.
+The airplane is fly over the city.|fly|flying|Use be plus verb-ing.
+The car show is in Sunday.|in|on|Use on with days.
+She is my cousin. I am sitting near she.|she|her|Use her after near.
+These is my favorite cars.|is|are|These is plural.
+The pilots is ready.|is|are|Pilots is plural.
+Can you helps me?|helps|help|Use the base verb after can.
+Let's not to fight.|to fight|fight|Use let's not plus the base verb.
+The party is at Saturday.|at|on|Use on with days.
+There are a gift on the table.|are|is|One gift takes is.
+My parents are watch a movie.|watch|watching|Use be plus verb-ing.
+I can am a pilot.|am|be|Use be after can.
+The boys are taking pictures with we.|we|us|Use us after with.
+Look to the purple car!|to|at|Use look at for something you see.
+Wait on your turn.|on|for|The phrase is wait for.
+Don't to touch the engine.|to touch|touch|Use don't plus the base verb.
+The show is on the morning.|on|in|Use in the morning.
+There aren't some cars here.|some|any|Use any in this negative sentence.
+Are there a pilot inside?|Are|Is|One pilot takes is.
+My uncle and aunt is here.|is|are|Two people take are.
+This is he notebook.|he|his|Use his before a noun.
+They can flying a plane.|flying|fly|Use the base verb after can.
+Be not late for the show.|Be not|Don't be|Use don't be for a negative instruction.
+What time are it?|are|is|Use is with it.
+The movie is in May fifth.|in|on|Use on with a date.
+The mice is behind the sofa.|is|are|Mice is plural.
+Everyone are ready.|are|is|Everyone takes is.
+The girl is take a walk.|take|taking|Use be plus verb-ing.
+Let's taking pictures.|taking|take|Use the base verb after let's.
+My favorite color are purple.|are|is|One color takes is.
+There is two elephants over there.|is|are|Two elephants take are.
+Can the pilot flies?|flies|fly|Use the base verb after can.
+The show is on eight o'clock.|on|at|Use at with a clock time.`.split('\n').map(x=>x.split('|'));
+const mc=`The airplane leaves ___ 7:30.|at|on|in|to|Use at for clock times.
+Look! The engineers ___ the engine.|are checking|is checking|are check|am checking|Use are plus verb-ing.
+Let's go with ___.|them|they|their|theirs|Use an object pronoun after with.
+Can your brother fly? Yes, he ___.|can|is|does|can't|Match can in the question.
+___ careful near the airplane.|Be|Is|Are|Being|Use the base verb for instructions.
+What day is the show?|Saturday|At noon|At the airport|In the morning|A day question asks for a weekday.
+Don't ___ the engine.|touch|touches|touching|to touch|Use the base verb after don't.
+There ___ two airplanes.|are|is|am|be|Use are with plural nouns.
+What's the date?|January 10th|Sunday|Nine thirty|In the afternoon|A date includes a month and day number.
+Are there ___ passengers?|any|a|an|much|Any fits a neutral plural question.
+This is ___ pencil case. It belongs to me.|my|I|me|they|Use my before a noun.
+The car is red, ___ the airplane is blue.|but|or|to|too|But connects contrasting ideas.
+___ is your uncle? He is in the kitchen.|Where|Who|What time|What day|Where asks for a place.
+The show is ___ Monday.|on|at|in|to|Use on with weekdays.
+Let's ___ a movie.|watch|watching|watches|to watch|Use the base verb after let's.
+The children ___ hungry.|are|is|am|be|Children is plural.
+I can see two ___.|mice|mouse|mouses|a mouse|Mice is the plural of mouse.
+The party is ___ the evening.|in|on|at|to|Use in the evening.
+Please wait ___ me.|for|at|on|in|The phrase is wait for.
+There ___ a sofa inside.|is|are|am|be|One sofa takes is.
+___ are you doing? I am studying.|What|Who|Where|What day|What asks about the action.
+The pilot is sitting ___ two passengers.|between|above|inside|on|Between means in the space separating two things.
+I like cars. My cousin likes cars, ___.|too|to|two|but|Too means also.
+My aunt is a writer. I like ___.|her|she|hers|he|Her is an object pronoun.
+___ run or fight here.|Don't|Not|Doesn't|Aren't|Use don't for negative instructions.
+The pilots ___ flying now.|are|is|am|be|Pilots is plural.
+Is your father a pilot? No, he ___.|isn't|aren't|can't|don't|Match is in the question.
+The show is ___ Saturday morning.|on|at|in|to|Use on for a specific day and part of day.
+There are ___ gifts on the table.|some|a|an|much|Some can describe plural nouns.
+What time is it?|It's six o'clock.|It's Monday.|It's May fifth.|It's a car.|A clock time answers the question.`.split('\n').map(x=>x.split('|'));
+const readings=[['The Car Exhibition','Today is Saturday. Ben and his cousin are at a car exhibition. Ben is looking at a purple Alfa Romeo. His cousin is taking pictures of a gray car. The cars are beautiful but expensive. Ben wants to be an engineer.',[['Where are they?','At a car exhibition','At school','At home','At a concert'],['What color is the Alfa Romeo?','Purple','Gray','Brown','White'],['What does Ben want to be?','An engineer','A pilot','A writer','A teacher']]],['At the Airport','Lisa and her parents are at the airport. Their airplane leaves at ten thirty in the morning. Her father is checking their tickets. Her mother is sitting near the window. Lisa is excited because this is her first flight.',[['When does the airplane leave?','10:30 a.m.','10:30 p.m.','11:30 a.m.','9:30 a.m.'],['What is her father doing?','Checking tickets','Taking pictures','Eating food','Flying'],['Who is sitting near the window?','Her mother','Her father','Lisa','Her cousin']]],['Supercar and Air Show','Saturday, January 9.\n09:00–10:00 Supercar exhibition\n10:00–11:00 Meet the pilots\n11:00–12:00 Air show\n12:00–13:00 Lunch\n13:00–14:00 Racing simulator\n14:00–15:00 Take pictures',[['What can you do at 10:30?','Meet the pilots','Eat lunch','Watch the air show','Play the simulator'],['When does the air show start?','11 a.m.','9 a.m.','10 a.m.','12 p.m.'],['What day is the event?','Saturday','Monday','Friday','Sunday']]],['A Special Gift','Jack is in the living room with his family. There is a gift on the table between two notebooks. It is a model airplane from his uncle and aunt. Jack is very happy. His sister has a model car, too. They are playing together.',[['Where is the gift?','On the table','Behind the sofa','In the kitchen','Under the bed'],['Who gave Jack the gift?','His uncle and aunt','His sister','His classmates','His parents'],['What does his sister have?','A model car','A model airplane','A notebook','A marker']]],['A Flight to the Zoo','Amy and her classmates are ready for a special trip. They are flying to a city with a popular zoo. There are some elephants, lions, tigers and zebras at the zoo. The students can take pictures, but they cannot give the animals food. Everyone must follow the rules.',[['Where are they going?','To a zoo','To a concert','To a garage','To a party'],['What can they do?','Take pictures','Give animals food','Fly the airplane','Touch the lions'],['What must everyone follow?','The rules','The pilots','The cars','The gifts']]],['The Pilot’s Weekend','On Saturday, Sam is free. He is a pilot and a big car fan. In the morning, he is cleaning up his garage. His favorite car is inside. At two p.m., he is meeting his cousin at a car show. They can shake hands with a famous driver and ask him to sign a notebook.',[['What is Sam doing in the morning?','Cleaning up his garage','Watching a movie','Flying a plane','Eating lunch'],['When is he meeting his cousin?','2 p.m.','2 a.m.','12 p.m.','9 a.m.'],['What can the driver sign?','A notebook','A wall','A sofa','A pencil case']]]];
+const $=id=>document.getElementById(id), app=$('app'), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}, esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), norm=s=>s.toLowerCase().trim().replace(/[’]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ');let mode,queue,pos,score,missed,locked,tiles,picked,level=1,round=10,review=false,attempted=false;const names=['Vocabulary Garage','Spelling Hangar','Grammar Mechanic','Flight Control','Reading Adventure'];function home(){app.innerHTML=`<h2>Choose your mission</h2><p>Train at your own pace. Mistakes are part of learning!</p><div class="panel"><label>Questions per mission: <select id="count"><option>10</option><option>20</option><option value="999">All</option></select></label><p>Grammar repair: <select id="level"><option value="1">1 — Highlight the mistake</option><option value="2">2 — Find the mistake</option><option value="3">3 — Rewrite the sentence</option></select></p></div>${names.map((n,i)=>`<button onclick="start(${i})">${i+1}. ${n}</button>`).join('')}<p><small>${vocab.length} vocabulary entries · ${grammar.length} grammar repairs · ${mc.length} grammar questions · ${readings.length} readings. No timer.</small></p>`}function start(m){mode=m;round=Number($('count').value);level=Number($('level').value);let bank=m<2?vocab:m===2?grammar:m===3?mc:readings;queue=shuffle(bank).slice(0,m===4?(round===999?6:3):round);if(m===4)queue=queue.flatMap(r=>r[2].map(q=>[r[0],r[1],q]));pos=score=0;missed=[];review=false;render()}function render(){locked=false;attempted=false;let q=queue[pos];if(!q){finish();return}let body='',opts=[];if(mode===0){body=`<h2>${esc(q[0])}</h2><p>Choose the meaning.</p>`;opts=shuffle([q[1],...shuffle(vocab.filter(v=>v[1]!==q[1])).slice(0,3).map(v=>v[1])]);}if(mode===1){let word=q[0].toUpperCase(), chars=[...word], indices=chars.map((c,i)=>/[A-Z]/.test(c)?i:-1).filter(i=>i>=0), hints=Math.min(indices.length-1,Math.max(1,Math.min(3,Math.floor(indices.length/4))));let shown=new Set(indices.slice(0,hints));tiles=shuffle(indices.filter(i=>!shown.has(i)).map(i=>chars[i]));picked=[];window.sp={chars,shown};body=`<h2>${esc(q[1])}</h2><p>Tap the letters in order.</p><div id="slots" class="slots"></div><div id="tiles" class="tiles"></div><button onclick="picked.pop();drawTiles()">Undo</button><button class="primary" onclick="checkSpell()">Check</button>`}if(mode===2){let sentence=esc(q[0]);if(level===1){let idx=q[0].lastIndexOf(q[1]);sentence=esc(q[0].slice(0,idx))+'<mark>'+esc(q[1])+'</mark>'+esc(q[0].slice(idx+q[1].length));}body=`<p>${level===1?'Replace the highlighted mistake.':level===2?'Find the mistake and type the correct word or phrase.':'Rewrite the entire sentence correctly.'}</p><h2>${sentence}</h2><input id="answer" autocomplete="off" placeholder="Your correction"><button class="primary" onclick="checkText()">Check</button>`}if(mode===3){body=`<h2>${esc(q[0])}</h2>`;opts=shuffle(q.slice(1,5))}if(mode===4){body=`<h2>${esc(q[0])}</h2><p style="white-space:pre-line">${esc(q[1])}</p><h3>${esc(q[2][0])}</h3>`;opts=shuffle(q[2].slice(1))}app.innerHTML=`<button onclick="home()">Home</button><small>${names[mode]} ${review?' / Review':''} · ${pos+1}/${queue.length} · First try: ${score}</small><div class="track"><div class="fill" style="width:${pos/queue.length*100}%"></div></div><div class="panel">${body}<div class="choices" id="choices"></div><p id="feedback" role="status"></p><button id="next" class="primary" hidden onclick="pos++;render()">Continue →</button></div>`;opts.forEach(o=>{let b=document.createElement('button');b.textContent=o;b.onclick=()=>check(o);$('choices').append(b)});if(mode===1)drawTiles();if(mode===2)$('answer').addEventListener('keydown',e=>{if(e.key==='Enter')checkText()})}function drawTiles(){let j=0;$('slots').textContent=sp.chars.map((c,i)=>!/[A-Z]/.test(c)||sp.shown.has(i)?c:(tiles[picked[j++]]||'_')).join('');$('tiles').innerHTML='';tiles.forEach((c,i)=>{let b=document.createElement('button');b.textContent=c;b.disabled=locked||picked.includes(i);b.onclick=()=>{picked.push(i);drawTiles()};$('tiles').append(b)})}function checkSpell(){if(picked.length!==tiles.length){$('feedback').textContent='Fill all the spaces first.';return}check($('slots').textContent)}function fixed(q){let i=q[0].lastIndexOf(q[1]);return q[0].slice(0,i)+q[2]+q[0].slice(i+q[1].length)}function checkText(){if(!$('answer').value.trim())return;check($('answer').value)}function check(a){if(locked)return;let q=queue[pos],correct=mode===0?q[1]:mode===1?q[0]:mode===2?(level===3?fixed(q):q[2]):mode===3?q[1]:q[2][1];let ok=norm(a)===norm(correct)||(mode===2&&norm(a)===norm(fixed(q)));let explanation=mode===2?q[3]+' '+fixed(q):mode===3?q[5]:'';if(ok){if(!attempted)score++;locked=true;$('feedback').className='good';$('feedback').textContent='Excellent! Mission progress secured. '+explanation;$('next').hidden=false;document.querySelectorAll('#choices button,#tiles button').forEach(b=>b.disabled=true);return}if(!attempted){missed.push(q);attempted=true}$('feedback').className='';$('feedback').textContent='Try again! '+(explanation?explanation+' ':'')+'Correct answer: '+correct;if(mode===1){picked=[];drawTiles()} }function finish(){app.innerHTML=`<div class="panel"><h2>Mission complete!</h2><h1>${score} / ${queue.length}</h1><p>First-attempt score. Every correction helps you improve.</p><p>${missed.length} questions to review.</p>${missed.length?'<button class="primary" onclick="retry()">Review missed questions</button>':''}<button onclick="home()">Choose another mission</button></div>`}function retry(){queue=shuffle(missed);pos=score=0;missed=[];review=true;render()}home();</script></html>
